@@ -23,6 +23,7 @@ export type Database = {
           question: string
           sort_order: number
         }
+        ComputedFields: never
         Insert: {
           answer: string
           created_at?: string
@@ -55,6 +56,7 @@ export type Database = {
           subject: string | null
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           admin_note?: string | null
           company?: string | null
@@ -92,6 +94,7 @@ export type Database = {
           quantity: number
           unit_price: number
         }
+        ComputedFields: never
         Insert: {
           id?: string
           order_id: string
@@ -146,6 +149,7 @@ export type Database = {
           updated_at: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           address: string
           address_detail?: string | null
@@ -197,6 +201,7 @@ export type Database = {
           reason: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           created_at?: string
@@ -235,6 +240,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           category?: string
           content?: string | null
@@ -271,6 +277,7 @@ export type Database = {
           title: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           author_label?: string
           content: string
@@ -317,6 +324,7 @@ export type Database = {
           summary: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           category?: string | null
           created_at?: string
@@ -383,6 +391,7 @@ export type Database = {
           updated_at: string
           username: string | null
         }
+        ComputedFields: never
         Insert: {
           ad_email_agreed_at?: string | null
           ad_sms_agreed_at?: string | null
@@ -434,6 +443,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string

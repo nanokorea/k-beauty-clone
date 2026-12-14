@@ -8,9 +8,9 @@ import instagramMark from "@/assets/instagram-mark.jpg.asset.json";
 import kakaoChannelMark from "@/assets/kakao-channel.jpg.asset.json";
 
 const company = {
-  name: "주식회사 SILION",
+  name: "주식회사 퓨어실",
   owner: "송인재",
-  bizNo: "000-00-00000",
+  bizNo: "505-87-03916",
   mailOrderNo: "2026-경기화성-0000호",
   address: "경기도 화성시 마도면 마도공단로 202 1F",
   phone: "070-4517-0773",

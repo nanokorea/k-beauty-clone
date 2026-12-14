@@ -9,7 +9,7 @@ export const Route = createFileRoute("/terms")({
   head: () => ({
     meta: [
       { title: "이용약관 — EI 공식몰" },
-      { name: "description", content: "주식회사 SILION EI 공식몰 이용약관입니다." },
+      { name: "description", content: "주식회사 퓨어실 EI 공식몰 이용약관입니다." },
       { property: "og:title", content: "이용약관 — EI 공식몰" },
       { property: "og:description", content: "EI 공식몰 이용약관" },
       { property: "og:type", content: "website" },

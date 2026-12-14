@@ -8,7 +8,7 @@ export const Route = createFileRoute("/privacy")({
   head: () => ({
     meta: [
       { title: "개인정보처리방침 — EI 공식몰" },
-      { name: "description", content: "주식회사 SILION EI 공식몰 개인정보처리방침입니다." },
+      { name: "description", content: "주식회사 퓨어실 EI 공식몰 개인정보처리방침입니다." },
       { property: "og:title", content: "개인정보처리방침 — EI 공식몰" },
       { property: "og:description", content: "EI 공식몰 개인정보처리방침" },
       { property: "og:type", content: "website" },
@@ -26,7 +26,7 @@ const sections: [string, string][] = [
   ["5. 개인정보의 파기", "보유 기간이 끝난 개인정보는 복구할 수 없는 방법으로 지체 없이 파기합니다."],
   ["6. 이용자의 권리", "이용자는 언제든지 자신의 개인정보를 조회·수정하거나 회원 탈퇴를 요청할 수 있습니다."],
   ["7. 개인정보 보호책임자", "성명: 송인재\n전화: 070-4517-0773\n이메일: info@EIsoap.com"],
-  ["8. 회사 정보", "주식회사 SILION\n경기도 화성시 마도면 마도공단로 202 1F"],
+  ["8. 회사 정보", "주식회사 퓨어실\n경기도 화성시 마도면 마도공단로 202 1F"],
 ];
 
 function PrivacyPage() {

@@ -8,6 +8,13 @@
       "when": 1792205887346,
       "tag": "0000_signup_points_3000",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797247323086,
+      "tag": "0001_restrict_product_images_read",
+      "breakpoints": true
     }
   ]
 }

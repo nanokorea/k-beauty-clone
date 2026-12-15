@@ -12,7 +12,7 @@ const company = {
   owner: "송인재",
   bizNo: "505-87-03916",
   mailOrderNo: "2026-경기화성-0000호",
-  address: "경기도 화성시 마도면 마도공단로 202 1F",
+  address: "경기도 화성시 만세구 팔탄면 252-1",
   phone: "070-4517-0773",
   email: "info@Eisoap.com",
   bottomEmail: "contact@Eisoap.com",
